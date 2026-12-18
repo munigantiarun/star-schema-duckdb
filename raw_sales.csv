@@ -1,0 +1,241 @@
+order_id,sale_date,customer_name,city,region,product_name,category,store_name,channel,quantity,unit_price
+1001,2021-07-01,Arjun Mehta,Pune,West,USB-C Cable,Accessories,Connaught Place Store,Retail,2,300
+1002,2021-07-01,Imran Ali,Jaipur,North,Monitor 24 inch,Displays,Connaught Place Store,Retail,1,9500
+1003,2021-07-01,Ravi Kumar,Vijayawada,South,Monitor 24 inch,Displays,Connaught Place Store,Retail,1,9500
+1004,2021-07-01,Vikram Rao,Bengaluru,South,USB-C Cable,Accessories,Andheri Store,Retail,2,300
+1005,2021-07-02,Priya Nair,Kochi,South,Monitor 24 inch,Displays,Andheri Store,Retail,1,9500
+1006,2021-07-02,Asha Reddy,Hyderabad,South,USB-C Cable,Accessories,Andheri Store,Retail,1,300
+1007,2021-07-03,Imran Ali,Jaipur,North,Keyboard,Accessories,Connaught Place Store,Retail,1,900
+1008,2021-07-03,Vikram Rao,Bengaluru,South,USB-C Cable,Accessories,Online Store,Online,1,300
+1009,2021-07-04,Karan Singh,Delhi,North,Keyboard,Accessories,Connaught Place Store,Retail,2,900
+1010,2021-07-04,Vikram Rao,Bengaluru,South,Wireless Mouse,Accessories,Online Store,Online,4,600
+1011,2021-07-04,Imran Ali,Jaipur,North,Monitor 27 inch,Displays,Connaught Place Store,Retail,1,15000
+1012,2021-07-04,Sana Khan,Lucknow,North,Webcam,Accessories,Andheri Store,Retail,3,2200
+1013,2021-07-05,Arjun Mehta,Pune,West,Wireless Mouse,Accessories,Hitech City Store,Retail,3,600
+1014,2021-07-06,Divya Patel,Ahmedabad,West,Webcam,Accessories,Hitech City Store,Retail,3,2200
+1015,2021-07-06,Vikram Rao,Bengaluru,South,Wireless Mouse,Accessories,Andheri Store,Retail,2,600
+1016,2021-07-06,Meera Iyer,Chennai,South,Wireless Mouse,Accessories,Connaught Place Store,Retail,1,600
+1017,2021-07-06,Divya Patel,Ahmedabad,West,USB-C Cable,Accessories,Andheri Store,Retail,3,300
+1018,2021-07-07,Divya Patel,Ahmedabad,West,USB-C Cable,Accessories,Online Store,Online,2,300
+1019,2021-07-07,Imran Ali,Jaipur,North,Monitor 27 inch,Displays,Online Store,Online,1,15000
+1020,2021-07-08,Neha Shah,Mumbai,West,Webcam,Accessories,Hitech City Store,Retail,4,2200
+1021,2021-07-09,Sana Khan,Lucknow,North,USB-C Cable,Accessories,Online Store,Online,4,300
+1022,2021-07-09,Neha Shah,Mumbai,West,Keyboard,Accessories,Online Store,Online,1,900
+1023,2021-07-10,Karan Singh,Delhi,North,Wireless Mouse,Accessories,Online Store,Online,4,600
+1024,2021-07-10,Karan Singh,Delhi,North,USB-C Cable,Accessories,Online Store,Online,2,300
+1025,2021-07-11,Priya Nair,Kochi,South,Keyboard,Accessories,Online Store,Online,1,900
+1026,2021-07-11,Asha Reddy,Hyderabad,South,USB-C Cable,Accessories,Online Store,Online,2,300
+1027,2021-07-11,Asha Reddy,Hyderabad,South,Laptop 14 inch,Laptops,Hitech City Store,Retail,1,52000
+1028,2021-07-11,Imran Ali,Jaipur,North,Monitor 24 inch,Displays,Connaught Place Store,Retail,2,9500
+1029,2021-07-11,Karan Singh,Delhi,North,USB-C Cable,Accessories,Online Store,Online,1,300
+1030,2021-07-12,Vikram Rao,Bengaluru,South,Webcam,Accessories,Online Store,Online,2,2200
+1031,2021-07-12,Asha Reddy,Hyderabad,South,USB-C Cable,Accessories,Online Store,Online,1,300
+1032,2021-07-12,Vikram Rao,Bengaluru,South,Keyboard,Accessories,Hitech City Store,Retail,2,900
+1033,2021-07-13,Sana Khan,Lucknow,North,Wireless Mouse,Accessories,Online Store,Online,1,600
+1034,2021-07-13,Ravi Kumar,Vijayawada,South,Webcam,Accessories,Online Store,Online,1,2200
+1035,2021-07-14,Divya Patel,Ahmedabad,West,USB-C Cable,Accessories,Hitech City Store,Retail,3,300
+1036,2021-07-14,Ravi Kumar,Vijayawada,South,Keyboard,Accessories,Online Store,Online,5,900
+1037,2021-07-15,Divya Patel,Ahmedabad,West,Keyboard,Accessories,Hitech City Store,Retail,3,900
+1038,2021-07-16,Karan Singh,Delhi,North,Wireless Mouse,Accessories,Andheri Store,Retail,4,600
+1039,2021-07-16,Divya Patel,Ahmedabad,West,Keyboard,Accessories,Hitech City Store,Retail,3,900
+1040,2021-07-17,Ravi Kumar,Vijayawada,South,Wireless Mouse,Accessories,Hitech City Store,Retail,5,600
+1041,2021-07-17,Rohit Das,Kolkata,East,Webcam,Accessories,Andheri Store,Retail,1,2200
+1042,2021-07-17,Meera Iyer,Chennai,South,Laptop 14 inch,Laptops,Connaught Place Store,Retail,2,52000
+1043,2021-07-17,Meera Iyer,Chennai,South,USB-C Cable,Accessories,Online Store,Online,3,300
+1044,2021-07-17,Neha Shah,Mumbai,West,Laptop 14 inch,Laptops,Online Store,Online,1,52000
+1045,2021-07-19,Arjun Mehta,Pune,West,Wireless Mouse,Accessories,Connaught Place Store,Retail,1,600
+1046,2021-07-20,Ravi Kumar,Vijayawada,South,Wireless Mouse,Accessories,Andheri Store,Retail,2,600
+1047,2021-07-20,Priya Nair,Kochi,South,Wireless Mouse,Accessories,Online Store,Online,1,600
+1048,2021-07-22,Arjun Mehta,Pune,West,USB-C Cable,Accessories,Connaught Place Store,Retail,2,300
+1049,2021-07-22,Ravi Kumar,Vijayawada,South,USB-C Cable,Accessories,Connaught Place Store,Retail,3,300
+1050,2021-07-23,Vikram Rao,Bengaluru,South,Laptop 14 inch,Laptops,Hitech City Store,Retail,1,52000
+1051,2021-07-23,Rohit Das,Kolkata,East,Wireless Mouse,Accessories,Online Store,Online,2,600
+1052,2021-07-24,Sana Khan,Lucknow,North,Wireless Mouse,Accessories,Online Store,Online,3,600
+1053,2021-07-24,Ravi Kumar,Vijayawada,South,Wireless Mouse,Accessories,Online Store,Online,4,600
+1054,2021-07-25,Meera Iyer,Chennai,South,USB-C Cable,Accessories,Hitech City Store,Retail,1,300
+1055,2021-07-25,Priya Nair,Kochi,South,Wireless Mouse,Accessories,Online Store,Online,2,600
+1056,2021-07-26,Arjun Mehta,Pune,West,Laptop 14 inch,Laptops,Connaught Place Store,Retail,1,52000
+1057,2021-07-26,Divya Patel,Ahmedabad,West,Wireless Mouse,Accessories,Online Store,Online,3,600
+1058,2021-07-26,Vikram Rao,Bengaluru,South,Keyboard,Accessories,Connaught Place Store,Retail,2,900
+1059,2021-07-26,Sana Khan,Lucknow,North,Keyboard,Accessories,Online Store,Online,1,900
+1060,2021-07-26,Vikram Rao,Bengaluru,South,USB-C Cable,Accessories,Online Store,Online,4,300
+1061,2021-07-26,Ravi Kumar,Vijayawada,South,Keyboard,Accessories,Online Store,Online,3,900
+1062,2021-07-27,Divya Patel,Ahmedabad,West,USB-C Cable,Accessories,Connaught Place Store,Retail,2,300
+1063,2021-07-27,Karan Singh,Delhi,North,Monitor 24 inch,Displays,Online Store,Online,2,9500
+1064,2021-07-28,Sana Khan,Lucknow,North,Wireless Mouse,Accessories,Hitech City Store,Retail,4,600
+1065,2021-07-28,Arjun Mehta,Pune,West,Laptop 14 inch,Laptops,Online Store,Online,1,52000
+1066,2021-07-28,Ravi Kumar,Vijayawada,South,Monitor 24 inch,Displays,Andheri Store,Retail,1,9500
+1067,2021-07-29,Priya Nair,Kochi,South,USB-C Cable,Accessories,Connaught Place Store,Retail,1,300
+1068,2021-07-29,Arjun Mehta,Pune,West,Keyboard,Accessories,Connaught Place Store,Retail,1,900
+1069,2021-07-30,Meera Iyer,Chennai,South,Webcam,Accessories,Online Store,Online,1,2200
+1070,2021-07-30,Sana Khan,Lucknow,North,Laptop 14 inch,Laptops,Online Store,Online,1,52000
+1071,2021-07-30,Meera Iyer,Chennai,South,USB-C Cable,Accessories,Andheri Store,Retail,2,300
+1072,2021-07-31,Imran Ali,Jaipur,North,USB-C Cable,Accessories,Andheri Store,Retail,4,300
+1073,2021-07-31,Neha Shah,Mumbai,West,Wireless Mouse,Accessories,Hitech City Store,Retail,2,600
+1074,2021-08-01,Karan Singh,Delhi,North,Keyboard,Accessories,Andheri Store,Retail,3,900
+1075,2021-08-01,Vikram Rao,Bengaluru,South,Keyboard,Accessories,Online Store,Online,4,900
+1076,2021-08-02,Neha Shah,Mumbai,West,Webcam,Accessories,Andheri Store,Retail,1,2200
+1077,2021-08-02,Arjun Mehta,Pune,West,Monitor 27 inch,Displays,Connaught Place Store,Retail,1,15000
+1078,2021-08-02,Meera Iyer,Chennai,South,Wireless Mouse,Accessories,Online Store,Online,5,600
+1079,2021-08-02,Asha Reddy,Hyderabad,South,USB-C Cable,Accessories,Online Store,Online,1,300
+1080,2021-08-03,Divya Patel,Ahmedabad,West,Keyboard,Accessories,Hitech City Store,Retail,2,900
+1081,2021-08-03,Ravi Kumar,Vijayawada,South,Keyboard,Accessories,Online Store,Online,1,900
+1082,2021-08-04,Ravi Kumar,Vijayawada,South,Laptop 14 inch,Laptops,Connaught Place Store,Retail,2,52000
+1083,2021-08-04,Divya Patel,Ahmedabad,West,Laptop 14 inch,Laptops,Connaught Place Store,Retail,1,52000
+1084,2021-08-05,Karan Singh,Delhi,North,Webcam,Accessories,Andheri Store,Retail,4,2200
+1085,2021-08-07,Priya Nair,Kochi,South,Monitor 24 inch,Displays,Hitech City Store,Retail,1,9500
+1086,2021-08-08,Neha Shah,Mumbai,West,Wireless Mouse,Accessories,Hitech City Store,Retail,2,600
+1087,2021-08-08,Sana Khan,Lucknow,North,Wireless Mouse,Accessories,Hitech City Store,Retail,1,600
+1088,2021-08-08,Priya Nair,Kochi,South,Keyboard,Accessories,Hitech City Store,Retail,1,900
+1089,2021-08-09,Arjun Mehta,Pune,West,USB-C Cable,Accessories,Andheri Store,Retail,2,300
+1090,2021-08-09,Priya Nair,Kochi,South,Monitor 24 inch,Displays,Online Store,Online,1,9500
+1091,2021-08-11,Neha Shah,Mumbai,West,USB-C Cable,Accessories,Andheri Store,Retail,2,300
+1092,2021-08-11,Neha Shah,Mumbai,West,USB-C Cable,Accessories,Hitech City Store,Retail,2,300
+1093,2021-08-12,Rohit Das,Kolkata,East,Monitor 24 inch,Displays,Online Store,Online,1,9500
+1094,2021-08-13,Vikram Rao,Bengaluru,South,USB-C Cable,Accessories,Online Store,Online,1,300
+1095,2021-08-13,Karan Singh,Delhi,North,Wireless Mouse,Accessories,Online Store,Online,2,600
+1096,2021-08-13,Meera Iyer,Chennai,South,Webcam,Accessories,Online Store,Online,1,2200
+1097,2021-08-14,Priya Nair,Kochi,South,USB-C Cable,Accessories,Online Store,Online,2,300
+1098,2021-08-15,Meera Iyer,Chennai,South,Webcam,Accessories,Online Store,Online,2,2200
+1099,2021-08-16,Meera Iyer,Chennai,South,Wireless Mouse,Accessories,Online Store,Online,1,600
+1100,2021-08-16,Vikram Rao,Bengaluru,South,Wireless Mouse,Accessories,Online Store,Online,1,600
+1101,2021-08-16,Arjun Mehta,Pune,West,Monitor 27 inch,Displays,Connaught Place Store,Retail,1,15000
+1102,2021-08-17,Vikram Rao,Bengaluru,South,Wireless Mouse,Accessories,Andheri Store,Retail,1,600
+1103,2021-08-17,Vikram Rao,Bengaluru,South,Webcam,Accessories,Online Store,Online,2,2200
+1104,2021-08-18,Asha Reddy,Hyderabad,South,Wireless Mouse,Accessories,Andheri Store,Retail,5,600
+1105,2021-08-19,Ravi Kumar,Vijayawada,South,Wireless Mouse,Accessories,Hitech City Store,Retail,2,600
+1106,2021-08-20,Divya Patel,Ahmedabad,West,Monitor 24 inch,Displays,Online Store,Online,2,9500
+1107,2021-08-20,Neha Shah,Mumbai,West,Webcam,Accessories,Online Store,Online,5,2200
+1108,2021-08-20,Divya Patel,Ahmedabad,West,USB-C Cable,Accessories,Hitech City Store,Retail,4,300
+1109,2021-08-20,Priya Nair,Kochi,South,Webcam,Accessories,Hitech City Store,Retail,1,2200
+1110,2021-08-20,Asha Reddy,Hyderabad,South,Wireless Mouse,Accessories,Online Store,Online,3,600
+1111,2021-08-21,Priya Nair,Kochi,South,Monitor 27 inch,Displays,Connaught Place Store,Retail,1,15000
+1112,2021-08-21,Priya Nair,Kochi,South,Monitor 27 inch,Displays,Connaught Place Store,Retail,1,15000
+1113,2021-08-22,Vikram Rao,Bengaluru,South,USB-C Cable,Accessories,Hitech City Store,Retail,1,300
+1114,2021-08-22,Arjun Mehta,Pune,West,Wireless Mouse,Accessories,Hitech City Store,Retail,2,600
+1115,2021-08-22,Sana Khan,Lucknow,North,Wireless Mouse,Accessories,Online Store,Online,3,600
+1116,2021-08-23,Vikram Rao,Bengaluru,South,Keyboard,Accessories,Connaught Place Store,Retail,1,900
+1117,2021-08-23,Neha Shah,Mumbai,West,Monitor 27 inch,Displays,Online Store,Online,2,15000
+1118,2021-08-23,Sana Khan,Lucknow,North,Webcam,Accessories,Online Store,Online,2,2200
+1119,2021-08-24,Ravi Kumar,Vijayawada,South,USB-C Cable,Accessories,Online Store,Online,3,300
+1120,2021-08-24,Arjun Mehta,Pune,West,USB-C Cable,Accessories,Online Store,Online,3,300
+1121,2021-08-24,Asha Reddy,Hyderabad,South,USB-C Cable,Accessories,Hitech City Store,Retail,1,300
+1122,2021-08-25,Vikram Rao,Bengaluru,South,USB-C Cable,Accessories,Online Store,Online,1,300
+1123,2021-08-25,Imran Ali,Jaipur,North,Monitor 24 inch,Displays,Hitech City Store,Retail,1,9500
+1124,2021-08-25,Neha Shah,Mumbai,West,Wireless Mouse,Accessories,Hitech City Store,Retail,4,600
+1125,2021-08-26,Arjun Mehta,Pune,West,USB-C Cable,Accessories,Andheri Store,Retail,2,300
+1126,2021-08-27,Neha Shah,Mumbai,West,USB-C Cable,Accessories,Andheri Store,Retail,1,300
+1127,2021-08-28,Sana Khan,Lucknow,North,USB-C Cable,Accessories,Online Store,Online,2,300
+1128,2021-08-28,Karan Singh,Delhi,North,Wireless Mouse,Accessories,Online Store,Online,1,600
+1129,2021-08-28,Priya Nair,Kochi,South,Webcam,Accessories,Connaught Place Store,Retail,1,2200
+1130,2021-08-29,Vikram Rao,Bengaluru,South,Wireless Mouse,Accessories,Connaught Place Store,Retail,5,600
+1131,2021-08-29,Arjun Mehta,Pune,West,Monitor 24 inch,Displays,Online Store,Online,1,9500
+1132,2021-09-02,Imran Ali,Jaipur,North,Monitor 27 inch,Displays,Online Store,Online,2,15000
+1133,2021-09-02,Sana Khan,Lucknow,North,Wireless Mouse,Accessories,Online Store,Online,3,600
+1134,2021-09-02,Imran Ali,Jaipur,North,Monitor 24 inch,Displays,Online Store,Online,1,9500
+1135,2021-09-02,Priya Nair,Kochi,South,Monitor 27 inch,Displays,Hitech City Store,Retail,1,15000
+1136,2021-09-03,Imran Ali,Jaipur,North,Keyboard,Accessories,Hitech City Store,Retail,3,900
+1137,2021-09-03,Neha Shah,Mumbai,West,Wireless Mouse,Accessories,Andheri Store,Retail,1,600
+1138,2021-09-04,Vikram Rao,Bengaluru,South,Monitor 24 inch,Displays,Online Store,Online,1,9500
+1139,2021-09-04,Karan Singh,Delhi,North,USB-C Cable,Accessories,Andheri Store,Retail,2,300
+1140,2021-09-04,Karan Singh,Delhi,North,USB-C Cable,Accessories,Online Store,Online,2,300
+1141,2021-09-05,Vikram Rao,Bengaluru,South,Wireless Mouse,Accessories,Online Store,Online,1,600
+1142,2021-09-06,Priya Nair,Kochi,South,USB-C Cable,Accessories,Online Store,Online,3,300
+1143,2021-09-08,Arjun Mehta,Pune,West,Webcam,Accessories,Hitech City Store,Retail,1,2200
+1144,2021-09-08,Priya Nair,Kochi,South,USB-C Cable,Accessories,Andheri Store,Retail,1,300
+1145,2021-09-08,Meera Iyer,Chennai,South,Wireless Mouse,Accessories,Andheri Store,Retail,1,600
+1146,2021-09-09,Asha Reddy,Hyderabad,South,Wireless Mouse,Accessories,Online Store,Online,1,600
+1147,2021-09-09,Ravi Kumar,Vijayawada,South,USB-C Cable,Accessories,Andheri Store,Retail,1,300
+1148,2021-09-09,Neha Shah,Mumbai,West,Monitor 24 inch,Displays,Online Store,Online,2,9500
+1149,2021-09-09,Divya Patel,Ahmedabad,West,Laptop 14 inch,Laptops,Online Store,Online,2,52000
+1150,2021-09-10,Neha Shah,Mumbai,West,USB-C Cable,Accessories,Online Store,Online,1,300
+1151,2021-09-11,Priya Nair,Kochi,South,Wireless Mouse,Accessories,Online Store,Online,1,600
+1152,2021-09-12,Divya Patel,Ahmedabad,West,Wireless Mouse,Accessories,Andheri Store,Retail,1,600
+1153,2021-09-13,Meera Iyer,Chennai,South,Wireless Mouse,Accessories,Connaught Place Store,Retail,1,600
+1154,2021-09-13,Divya Patel,Ahmedabad,West,Laptop 14 inch,Laptops,Andheri Store,Retail,1,52000
+1155,2021-09-14,Asha Reddy,Hyderabad,South,Wireless Mouse,Accessories,Andheri Store,Retail,1,600
+1156,2021-09-15,Ravi Kumar,Vijayawada,South,Webcam,Accessories,Online Store,Online,1,2200
+1157,2021-09-15,Rohit Das,Kolkata,East,Wireless Mouse,Accessories,Online Store,Online,1,600
+1158,2021-09-15,Asha Reddy,Hyderabad,South,Webcam,Accessories,Online Store,Online,1,2200
+1159,2021-09-17,Divya Patel,Ahmedabad,West,Keyboard,Accessories,Connaught Place Store,Retail,1,900
+1160,2021-09-17,Karan Singh,Delhi,North,Monitor 24 inch,Displays,Online Store,Online,1,9500
+1161,2021-09-17,Sana Khan,Lucknow,North,USB-C Cable,Accessories,Hitech City Store,Retail,2,300
+1162,2021-09-17,Imran Ali,Jaipur,North,Wireless Mouse,Accessories,Connaught Place Store,Retail,1,600
+1163,2021-09-17,Priya Nair,Kochi,South,Monitor 27 inch,Displays,Online Store,Online,2,15000
+1164,2021-09-18,Karan Singh,Delhi,North,Webcam,Accessories,Andheri Store,Retail,2,2200
+1165,2021-09-19,Meera Iyer,Chennai,South,Wireless Mouse,Accessories,Hitech City Store,Retail,5,600
+1166,2021-09-20,Ravi Kumar,Vijayawada,South,Laptop 14 inch,Laptops,Andheri Store,Retail,1,52000
+1167,2021-09-20,Imran Ali,Jaipur,North,Monitor 24 inch,Displays,Connaught Place Store,Retail,1,9500
+1168,2021-09-22,Arjun Mehta,Pune,West,USB-C Cable,Accessories,Online Store,Online,1,300
+1169,2021-09-23,Vikram Rao,Bengaluru,South,Laptop 14 inch,Laptops,Online Store,Online,2,52000
+1170,2021-09-24,Divya Patel,Ahmedabad,West,Monitor 24 inch,Displays,Online Store,Online,1,9500
+1171,2021-09-26,Imran Ali,Jaipur,North,Wireless Mouse,Accessories,Online Store,Online,1,600
+1172,2021-09-26,Vikram Rao,Bengaluru,South,USB-C Cable,Accessories,Hitech City Store,Retail,2,300
+1173,2021-09-27,Vikram Rao,Bengaluru,South,Wireless Mouse,Accessories,Online Store,Online,3,600
+1174,2021-09-28,Vikram Rao,Bengaluru,South,Wireless Mouse,Accessories,Online Store,Online,1,600
+1175,2021-09-28,Asha Reddy,Hyderabad,South,Monitor 27 inch,Displays,Online Store,Online,1,15000
+1176,2021-09-29,Vikram Rao,Bengaluru,South,Wireless Mouse,Accessories,Andheri Store,Retail,1,600
+1177,2021-09-29,Rohit Das,Kolkata,East,Laptop 14 inch,Laptops,Hitech City Store,Retail,1,52000
+1178,2021-10-01,Imran Ali,Jaipur,North,USB-C Cable,Accessories,Online Store,Online,5,300
+1179,2021-10-01,Imran Ali,Jaipur,North,Laptop 14 inch,Laptops,Hitech City Store,Retail,1,52000
+1180,2021-10-01,Neha Shah,Mumbai,West,USB-C Cable,Accessories,Online Store,Online,1,300
+1181,2021-10-02,Ravi Kumar,Vijayawada,South,USB-C Cable,Accessories,Hitech City Store,Retail,4,300
+1182,2021-10-02,Divya Patel,Ahmedabad,West,Wireless Mouse,Accessories,Andheri Store,Retail,1,600
+1183,2021-10-03,Ravi Kumar,Vijayawada,South,USB-C Cable,Accessories,Online Store,Online,1,300
+1184,2021-10-03,Priya Nair,Kochi,South,Keyboard,Accessories,Hitech City Store,Retail,1,900
+1185,2021-10-04,Arjun Mehta,Pune,West,USB-C Cable,Accessories,Online Store,Online,3,300
+1186,2021-10-04,Sana Khan,Lucknow,North,Webcam,Accessories,Online Store,Online,2,2200
+1187,2021-10-04,Asha Reddy,Hyderabad,South,Monitor 27 inch,Displays,Online Store,Online,2,15000
+1188,2021-10-04,Neha Shah,Mumbai,West,Keyboard,Accessories,Online Store,Online,5,900
+1189,2021-10-04,Priya Nair,Kochi,South,Keyboard,Accessories,Connaught Place Store,Retail,1,900
+1190,2021-10-04,Neha Shah,Mumbai,West,USB-C Cable,Accessories,Hitech City Store,Retail,3,300
+1191,2021-10-05,Karan Singh,Delhi,North,Laptop 14 inch,Laptops,Hitech City Store,Retail,1,52000
+1192,2021-10-06,Karan Singh,Delhi,North,USB-C Cable,Accessories,Connaught Place Store,Retail,2,300
+1193,2021-10-07,Arjun Mehta,Pune,West,Webcam,Accessories,Online Store,Online,1,2200
+1194,2021-10-08,Ravi Kumar,Vijayawada,South,Keyboard,Accessories,Online Store,Online,1,900
+1195,2021-10-08,Vikram Rao,Bengaluru,South,Keyboard,Accessories,Andheri Store,Retail,1,900
+1196,2021-10-08,Arjun Mehta,Pune,West,Wireless Mouse,Accessories,Andheri Store,Retail,2,600
+1197,2021-10-08,Sana Khan,Lucknow,North,Laptop 16 inch,Laptops,Andheri Store,Retail,1,71000
+1198,2021-10-09,Sana Khan,Lucknow,North,Laptop 16 inch,Laptops,Connaught Place Store,Retail,1,71000
+1199,2021-10-10,Asha Reddy,Hyderabad,South,Webcam,Accessories,Online Store,Online,2,2200
+1200,2021-10-10,Sana Khan,Lucknow,North,USB-C Cable,Accessories,Andheri Store,Retail,5,300
+1201,2021-10-11,Karan Singh,Delhi,North,Keyboard,Accessories,Online Store,Online,2,900
+1202,2021-10-11,Karan Singh,Delhi,North,Wireless Mouse,Accessories,Hitech City Store,Retail,1,600
+1203,2021-10-11,Asha Reddy,Hyderabad,South,Wireless Mouse,Accessories,Online Store,Online,3,600
+1204,2021-10-11,Imran Ali,Jaipur,North,USB-C Cable,Accessories,Andheri Store,Retail,1,300
+1205,2021-10-11,Arjun Mehta,Pune,West,USB-C Cable,Accessories,Andheri Store,Retail,1,300
+1206,2021-10-12,Imran Ali,Jaipur,North,Webcam,Accessories,Hitech City Store,Retail,3,2200
+1207,2021-10-12,Karan Singh,Delhi,North,Laptop 14 inch,Laptops,Online Store,Online,1,52000
+1208,2021-10-12,Priya Nair,Kochi,South,Webcam,Accessories,Hitech City Store,Retail,1,2200
+1209,2021-10-12,Ravi Kumar,Vijayawada,South,USB-C Cable,Accessories,Andheri Store,Retail,3,300
+1210,2021-10-13,Sana Khan,Lucknow,North,USB-C Cable,Accessories,Connaught Place Store,Retail,1,300
+1211,2021-10-14,Karan Singh,Delhi,North,Webcam,Accessories,Online Store,Online,1,2200
+1212,2021-10-14,Vikram Rao,Bengaluru,South,Monitor 24 inch,Displays,Andheri Store,Retail,2,9500
+1213,2021-10-14,Vikram Rao,Bengaluru,South,Wireless Mouse,Accessories,Andheri Store,Retail,3,600
+1214,2021-10-15,Vikram Rao,Bengaluru,South,Webcam,Accessories,Online Store,Online,2,2200
+1215,2021-10-15,Sana Khan,Lucknow,North,Wireless Mouse,Accessories,Hitech City Store,Retail,2,600
+1216,2021-10-15,Arjun Mehta,Pune,West,Monitor 24 inch,Displays,Hitech City Store,Retail,1,9500
+1217,2021-10-16,Imran Ali,Jaipur,North,Wireless Mouse,Accessories,Online Store,Online,1,600
+1218,2021-10-16,Vikram Rao,Bengaluru,South,Laptop 14 inch,Laptops,Andheri Store,Retail,2,52000
+1219,2021-10-19,Ravi Kumar,Vijayawada,South,Monitor 24 inch,Displays,Online Store,Online,1,9500
+1220,2021-10-19,Imran Ali,Jaipur,North,Laptop 14 inch,Laptops,Hitech City Store,Retail,1,52000
+1221,2021-10-19,Imran Ali,Jaipur,North,USB-C Cable,Accessories,Online Store,Online,1,300
+1222,2021-10-20,Sana Khan,Lucknow,North,Wireless Mouse,Accessories,Online Store,Online,2,600
+1223,2021-10-21,Ravi Kumar,Vijayawada,South,Wireless Mouse,Accessories,Connaught Place Store,Retail,1,600
+1224,2021-10-21,Karan Singh,Delhi,North,Webcam,Accessories,Hitech City Store,Retail,1,2200
+1225,2021-10-22,Divya Patel,Ahmedabad,West,Laptop 14 inch,Laptops,Online Store,Online,2,52000
+1226,2021-10-22,Sana Khan,Lucknow,North,Keyboard,Accessories,Online Store,Online,1,900
+1227,2021-10-23,Meera Iyer,Chennai,South,Laptop 14 inch,Laptops,Online Store,Online,1,52000
+1228,2021-10-23,Ravi Kumar,Vijayawada,South,Keyboard,Accessories,Andheri Store,Retail,1,900
+1229,2021-10-23,Rohit Das,Kolkata,East,Webcam,Accessories,Connaught Place Store,Retail,1,2200
+1230,2021-10-24,Neha Shah,Mumbai,West,Wireless Mouse,Accessories,Online Store,Online,1,600
+1231,2021-10-25,Neha Shah,Mumbai,West,Monitor 24 inch,Displays,Online Store,Online,1,9500
+1232,2021-10-25,Arjun Mehta,Pune,West,Keyboard,Accessories,Connaught Place Store,Retail,1,900
+1233,2021-10-27,Arjun Mehta,Pune,West,Monitor 24 inch,Displays,Connaught Place Store,Retail,1,9500
+1234,2021-10-27,Ravi Kumar,Vijayawada,South,USB-C Cable,Accessories,Online Store,Online,2,300
+1235,2021-10-28,Ravi Kumar,Vijayawada,South,Webcam,Accessories,Online Store,Online,1,2200
+1236,2021-10-28,Vikram Rao,Bengaluru,South,Webcam,Accessories,Hitech City Store,Retail,1,2200
+1237,2021-10-28,Imran Ali,Jaipur,North,Webcam,Accessories,Andheri Store,Retail,5,2200
+1238,2021-10-29,Priya Nair,Kochi,South,Monitor 24 inch,Displays,Online Store,Online,1,9500
+1239,2021-10-30,Asha Reddy,Hyderabad,South,Wireless Mouse,Accessories,Hitech City Store,Retail,2,600
+1240,2021-10-31,Vikram Rao,Bengaluru,South,Laptop 14 inch,Laptops,Andheri Store,Retail,1,52000
