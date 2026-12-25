@@ -49,6 +49,10 @@ In one flat table, details like a customer's city are repeated on every order, s
 | 07_final_checks | Compare the fact table with the raw data |
 | 08_data_visualisation | Answer the business questions |
 
+**Interactive SQL walkthrough:** `top_category_per_fiscal_year_write_vs_run.html`
+shows, step by step, how the "top category per fiscal year" query is written and
+how it runs. Open it in any web browser, or in the VS Code integrated browser.
+
 ## Data quality checks
 - Row count: 240 in both the raw and fact tables
 - Total sales: ₹2,409,000 in both the raw and fact tables
