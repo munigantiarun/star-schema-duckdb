@@ -1,4 +1,4 @@
-Why a star schema?
+##Why a star schema?
 
 In one flat table, details like a customer's city are repeated on every order, so a single missed update gives a wrong report without any error. A star schema stores each detail once, in a dimension table, so there's one place to fix it and one version of the truth. Queries stay simple too: it's always the fact table plus the dimensions you need.
 
