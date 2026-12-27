@@ -12,7 +12,7 @@ print(f'Bronze Rows: ', con.sql("SELECT COUNT(*) FROM raw_messy").fetchall()[0][
 #silver : fix the city spellings
 con.sql("""
 CREATE OR REPLACE TABLE city_map AS
-SELECT 'banglore' AS wrong_city, 'bengaluru' AS right_city
+SELECT 'bangalore' AS wrong_city, 'bengaluru' AS right_city
 """)
 
 print('City map rows: ', con.sql("SELECT COUNT(*) FROM city_map").fetchall()[0][0])
@@ -76,8 +76,7 @@ LEFT JOIN product_price p ON p.product_name = c.product_name
 print("Clean type rows: ", con.sql("SELECT COUNT(*) FROM clean_typed").fetchall()[0][0])
 
 
-con.sql("""
-        
+con.sql("""  
 CREATE OR REPLACE TABLE clean_sales AS
 WITH numbered AS(
     SELECT
@@ -87,9 +86,121 @@ WITH numbered AS(
 )
 SELECT * EXCLUDE(row_num)
 FROM numbered
-WHERE row_num = 1
-    
-        
+WHERE row_num = 1      
 """)
 print("Clean sales rows: ", con.sql("SELECT COUNT(*) FROM clean_sales").fetchall()[0][0])
+print("Cities: ", con.sql("SELECT COUNT(DISTINCT city) FROM clean_sales").fetchall()[0][0])
+
+
+#Gold: build the star_schema
+##dim_store
+con.sql("DROP TABLE IF EXISTS fact_sales")
+con.sql("DROP TABLE IF EXISTS dim_store")
+con.sql("""
+CREATE TABLE dim_store(
+    store_key INTEGER PRIMARY KEY,
+    store_name VARCHAR NOT NULL UNIQUE,
+    channel VARCHAR NOT NULL
+)        
+""")
+con.sql("""
+INSERT INTO dim_store(store_key, store_name, channel)
+WITH stores AS(
+    SELECT DISTINCT store_name, channel
+    FROM clean_sales
+)        
+SELECT ROW_NUMBER() OVER (ORDER BY store_name), store_name, channel
+FROM stores
+""")
+dim_store_row_count = con.sql("SELECT COUNT(*) FROM dim_store").fetchall()[0][0]
+print("dim_store rows: ", dim_store_row_count)
+print(con.sql("SELECT * FROM dim_store ORDER BY store_key").df())
+
+
+#dim_customer
+
+con.sql("DROP TABLE IF EXISTS dim_customer")
+con.sql("""
+CREATE TABLE dim_customer(
+    customer_key INTEGER PRIMARY KEY,
+    customer_name VARCHAR NOT NULL UNIQUE, 
+    city VARCHAR NOT NULL,
+    region VARCHAR NOT NULL
+)     
+""")
+con.sql("""
+INSERT INTO dim_customer (customer_key, customer_name, city, region)     
+WITH customers AS(
+    SELECT DISTINCT customer_name, city, region
+    FROM clean_sales
+)
+SELECT 
+    ROW_NUMBER() OVER (ORDER BY customer_name),
+    customer_name,
+    city,
+    region
+FROM customers
+""")
+print("dim_customer_row_count: ", con.sql("SELECT COUNT(*) FROM dim_customer").fetchall()[0][0])
+print(con.sql("SELECT * FROM dim_customer").df())
+
+#dim_product
+con.sql("DROP TABLE IF EXISTS dim_product")
+con.sql("""
+
+CREATE TABLE dim_product(
+    product_key INTEGER PRIMARY KEY,
+    product_name VARCHAR NOT NULL UNIQUE,
+    category VARCHAR NOT NULL
+)
+""")
+con.sql("""
+INSERT INTO dim_product(product_key, product_name, category)
+WITH products AS(
+    SELECT DISTINCT product_name, category FROM clean_sales
+)        
+SELECT
+    ROW_NUMBER() OVER (ORDER BY product_name) AS product_key,
+    product_name,
+    category
+FROM products
+ORDER BY product_key
+""")
+print("dim_product_rows: ", con.sql("SELECT COUNT(*) FROM dim_product").fetchall()[0][0])
+print(con.sql("SELECT * FROM dim_product").df())
+
+#dim_date
+con.sql("DROP TABLE IF EXISTS dim_date")
+con.sql("""
+CREATE TABLE dim_date(
+    date_key INTEGER PRIMARY KEY,
+    calendar_date DATE NOT NULL UNIQUE,
+    month_name VARCHAR(9) NOT NULL,
+    calendar_year INTEGER NOT NULL,
+    fiscal_year INTEGER NOT NULL
+)        
+""")
+con.sql("""
+INSERT INTO dim_date(date_key, calendar_date, month_name, calendar_year, fiscal_year)
+WITH dates AS(
+    SELECT CAST(day AS DATE) AS calendar_date
+    FROM generate_series(
+        (SELECT MIN(sale_date) FROM clean_sales),
+        (SELECT MAX(sale_date) FROM clean_sales),
+        INTERVAL '1 day'
+    ) AS generated_days(day)
+)    
+SELECT
+    EXTRACT(YEAR FROM calendar_date)*10000
+        + EXTRACT (MONTH FROM calendar_date) * 100
+        + EXTRACT (DAY FROM calendar_date),
+    calendar_date,
+    monthname(calendar_date),
+    EXTRACT(YEAR FROM calendar_date),
+    EXTRACT(YEAR FROM calendar_date + INTERVAL '4 months')
+FROM dates
+""")
+print(con.sql("SELECT COUNT(*) FROM dim_date").fetchall()[0][0])
+
+
 con.close()
