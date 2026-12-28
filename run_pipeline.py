@@ -153,7 +153,7 @@ con.sql("""
 INSERT INTO dim_customer (customer_key, customer_name, city, region)     
 WITH customers AS(
     SELECT DISTINCT customer_name, city, region
-    FROM clean_sales
+    FROM raw_customers
 )
 SELECT 
     ROW_NUMBER() OVER (ORDER BY customer_name),
@@ -178,7 +178,7 @@ CREATE TABLE dim_product(
 con.sql("""
 INSERT INTO dim_product(product_key, product_name, category)
 WITH products AS(
-    SELECT DISTINCT product_name, category FROM clean_sales
+    SELECT DISTINCT product_name, category FROM raw_products
 )        
 SELECT
     ROW_NUMBER() OVER (ORDER BY product_name) AS product_key,
