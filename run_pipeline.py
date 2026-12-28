@@ -9,6 +9,25 @@ SELECT * FROM read_csv('raw_sales_messy.csv', all_varchar = true)
 """)
 print(f'Bronze Rows: ', con.sql("SELECT COUNT(*) FROM raw_messy").fetchall()[0][0])
 
+
+
+#Bronze: load into product list from JSON
+con.sql("""
+CREATE OR REPLACE TABLE raw_products AS
+SELECT * FROM read_json('products.json')
+""")
+
+print("Bronze products: ", con.sql("SELECT COUNT(*) FROM raw_products").fetchall()[0][0])
+
+
+#Bronze: load the customers from PostgreSQL
+con.sql("ATTACH 'dbname=postgres host=localhost' AS pg (TYPE postgres, READ_ONLY)")
+con.sql("""
+CREATE OR REPLACE TABLE raw_customers AS
+SELECT * FROM pg.public.customers
+""")
+print("Bronze customers: ", con.sql("SELECT COUNT(*) FROM raw_customers").fetchall()[0][0])
+
 #silver : fix the city spellings
 con.sql("""
 CREATE OR REPLACE TABLE city_map AS
@@ -132,7 +151,7 @@ con.sql("""
 INSERT INTO dim_customer (customer_key, customer_name, city, region)     
 WITH customers AS(
     SELECT DISTINCT customer_name, city, region
-    FROM clean_sales
+    FROM raw_customers
 )
 SELECT 
     ROW_NUMBER() OVER (ORDER BY customer_name),
@@ -157,7 +176,7 @@ CREATE TABLE dim_product(
 con.sql("""
 INSERT INTO dim_product(product_key, product_name, category)
 WITH products AS(
-    SELECT DISTINCT product_name, category FROM clean_sales
+    SELECT DISTINCT product_name, category FROM raw_products
 )        
 SELECT
     ROW_NUMBER() OVER (ORDER BY product_name) AS product_key,
@@ -239,8 +258,10 @@ print("fact_sale_count: ", con.sql("SELECT COUNT(*) FROM fact_sales").fetchall()
 silver = con.sql("SELECT COUNT(*), SUM(quantity * unit_price) FROM clean_sales").fetchall()[0]
 gold = con.sql("SELECT COUNT(*), SUM(sales_amount) FROM fact_sales").fetchall()[0]
 print("Silver: ", silver, "Gold: ", gold)
-assert silver[0] == gold[0]
-assert silver[1] == gold[1]
+
+assert silver[0] == gold[0], "Row counts don't match"
+assert silver[1] == gold[1], "Total sales don't match"
+
 print("Pipeline Finished: all checks passed")
 
 
