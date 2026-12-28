@@ -234,4 +234,14 @@ LEFT JOIN dim_store st ON st.store_name = s.store_name
 """)
 print("fact_sale_count: ", con.sql("SELECT COUNT(*) FROM fact_sales").fetchall()[0][0])
 
+
+#final_check: silver and gold must match
+silver = con.sql("SELECT COUNT(*), SUM(quantity * unit_price) FROM clean_sales").fetchall()[0]
+gold = con.sql("SELECT COUNT(*), SUM(sales_amount) FROM fact_sales").fetchall()[0]
+print("Silver: ", silver, "Gold: ", gold)
+assert silver[0] == gold[0]
+assert silver[1] == gold[1]
+print("Pipeline Finished: all checks passed")
+
+
 con.close()
