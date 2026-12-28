@@ -21,7 +21,6 @@ print("Bronze products: ", con.sql("SELECT COUNT(*) FROM raw_products").fetchall
 
 
 #Bronze: load the customers from PostgreSQL
-#Bronze: load the customers from PostgreSQL
 con.sql("ATTACH 'dbname=postgres host=localhost' AS pg (TYPE postgres, READ_ONLY)")
 con.sql("""
 CREATE OR REPLACE TABLE raw_customers AS
