@@ -202,5 +202,36 @@ FROM dates
 """)
 print(con.sql("SELECT COUNT(*) FROM dim_date").fetchall()[0][0])
 
+#fact_sales
+con.sql("""
+CREATE TABLE fact_sales(
+    order_id INTEGER PRIMARY KEY,
+    date_key INTEGER NOT NULL REFERENCES dim_date(date_key),
+    customer_key INTEGER NOT NULL REFERENCES dim_customer(customer_key),
+    product_key INTEGER NOT NULL REFERENCES dim_product(product_key),
+    store_key INTEGER NOT NULL REFERENCES dim_store(store_key),
+    quantity INTEGER NOT NULL,
+    unit_price DECIMAL(12,2) NOT NULL,
+    sales_amount DECIMAL(12,2) NOT NULL
+)
+""")
+con.sql("""
+INSERT INTO fact_sales(order_id, date_key, customer_key, product_key, store_key, quantity, unit_price, sales_amount)        
+SELECT
+    s.order_id, 
+    d.date_key,
+    c.customer_key,
+    p.product_key,
+    st.store_key,
+    s.quantity,
+    s.unit_price, 
+    s.quantity * s.unit_price
+FROM clean_sales s
+LEFT JOIN dim_date d ON d.calendar_date = s.sale_date
+LEFT JOIN dim_customer c ON c.customer_name = s.customer_name
+LEFT JOIN dim_product p ON p.product_name = s.product_name
+LEFT JOIN dim_store st ON st.store_name = s.store_name
+""")
+print("fact_sale_count: ", con.sql("SELECT COUNT(*) FROM fact_sales").fetchall()[0][0])
 
 con.close()
