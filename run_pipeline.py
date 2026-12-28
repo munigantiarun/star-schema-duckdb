@@ -9,6 +9,27 @@ SELECT * FROM read_csv('raw_sales_messy.csv', all_varchar = true)
 """)
 print(f'Bronze Rows: ', con.sql("SELECT COUNT(*) FROM raw_messy").fetchall()[0][0])
 
+
+
+#Bronze: load into product list from JSON
+con.sql("""
+CREATE OR REPLACE TABLE raw_products AS
+SELECT * FROM read_json('products.json')
+""")
+
+print("Bronze products: ", con.sql("SELECT COUNT(*) FROM raw_products").fetchall()[0][0])
+
+
+#Bronze: load the customers from PostgreSQL
+con.sql("ATTACH 'dbname=postgres host=localhost' AS pg(TYPE postgres)")
+con.sql("""
+CREATE OR REPLACE TABLE pg.public.customers AS
+SELECT DISTINCT customer_name, city, region
+FROM read_csv('raw_sales.csv')
+ORDER BY customer_name
+""")
+print("Bronze customers: ", con.sql("SELECT COUNT(*) FROM raw_customers").fetchall()[0][0])
+
 #silver : fix the city spellings
 con.sql("""
 CREATE OR REPLACE TABLE city_map AS
@@ -245,14 +266,5 @@ assert silver[1] == gold[1], "Total sales don't match"
 
 print("Pipeline Finished: all checks passed")
 
-
-
-#Bronze: load into product list from JSON
-con.sql("""
-CREATE OR REPLACE TABLE raw_products AS
-SELECT * FROM read_json('products.json')
-""")
-
-print("Bronze products: ", con.sql("SELECT COUNT(*) FROM raw_products").fetchall()[0][0])
 
 con.close()
