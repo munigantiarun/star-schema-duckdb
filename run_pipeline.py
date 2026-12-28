@@ -21,12 +21,11 @@ print("Bronze products: ", con.sql("SELECT COUNT(*) FROM raw_products").fetchall
 
 
 #Bronze: load the customers from PostgreSQL
-con.sql("ATTACH 'dbname=postgres host=localhost' AS pg(TYPE postgres)")
+#Bronze: load the customers from PostgreSQL
+con.sql("ATTACH 'dbname=postgres host=localhost' AS pg (TYPE postgres, READ_ONLY)")
 con.sql("""
-CREATE OR REPLACE TABLE pg.public.customers AS
-SELECT DISTINCT customer_name, city, region
-FROM read_csv('raw_sales.csv')
-ORDER BY customer_name
+CREATE OR REPLACE TABLE raw_customers AS
+SELECT * FROM pg.public.customers
 """)
 print("Bronze customers: ", con.sql("SELECT COUNT(*) FROM raw_customers").fetchall()[0][0])
 
