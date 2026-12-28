@@ -239,9 +239,20 @@ print("fact_sale_count: ", con.sql("SELECT COUNT(*) FROM fact_sales").fetchall()
 silver = con.sql("SELECT COUNT(*), SUM(quantity * unit_price) FROM clean_sales").fetchall()[0]
 gold = con.sql("SELECT COUNT(*), SUM(sales_amount) FROM fact_sales").fetchall()[0]
 print("Silver: ", silver, "Gold: ", gold)
-assert silver[0] == gold[0]
-assert silver[1] == gold[1]
+
+assert silver[0] == gold[0], "Row counts don't match"
+assert silver[1] == gold[1], "Total sales don't match"
+
 print("Pipeline Finished: all checks passed")
 
+
+
+#Bronze: load into product list from JSON
+con.sql("""
+CREATE OR REPLACE TABLE raw_products AS
+SELECT * FROM read_json('products.json')
+""")
+
+print("Bronze products: ", con.sql("SELECT COUNT(*) FROM raw_products").fetchall()[0][0])
 
 con.close()

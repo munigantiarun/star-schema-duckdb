@@ -1,0 +1,10 @@
+[
+	{"product_name":"Keyboard","category":"Accessories","unit_price":900},
+	{"product_name":"Laptop 14 inch","category":"Laptops","unit_price":52000},
+	{"product_name":"Laptop 16 inch","category":"Laptops","unit_price":71000},
+	{"product_name":"Monitor 24 inch","category":"Displays","unit_price":9500},
+	{"product_name":"Monitor 27 inch","category":"Displays","unit_price":15000},
+	{"product_name":"USB-C Cable","category":"Accessories","unit_price":300},
+	{"product_name":"Webcam","category":"Accessories","unit_price":2200},
+	{"product_name":"Wireless Mouse","category":"Accessories","unit_price":600}
+]
